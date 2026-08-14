@@ -8,8 +8,8 @@
   "About Me" => %{
     "Me" => ["Christian", "Husband", "Dad"],
     "Tech" => ["Elixir", "Go", "Typescript", "C#"],
-    "Hobbies" => ["BJJ", "Barbells & Sandbags", "Skateboarding", "Fishing", "War Hammer40k"],
     "Interests" => ["Game Dev", "Minimalism", "DIY", "Anime"],
+    "Hobbies" => ["BJJ", "Barbells & Sandbags", "Skateboarding", "Fishing", "War Hammer40k"]
   }
 }
 ```
