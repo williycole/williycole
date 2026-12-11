@@ -1,32 +1,15 @@
-<!--
-**williycole/williycole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. 
--->
-## Doing the dev thing since 2019. 
+### Hey, I'm Cole
+
+Doing the dev thing since 2019. Christian, Husband, Dad.
 
 ```elixir
 %{
-  "About Me" => %{
-    "Me" => ["Christian", "Husband", "Dad"],
-    "Tech" => ["Elixir", "Go", "Typescript", "C#"],
-    "Interests" => ["Game Dev", "Minimalism", "DIY", "Anime"],
-    "Hobbies" => ["BJJ", "Barbells & Sandbags", "Skateboarding", "Fishing", "War Hammer40k"]
-  }
+  tech: ["elixir", "go", "lua", "c", "typescript", "c#"],
+  into: ["minimalism", "gamedev", "diy", "anime"],
+  off_screen: ["bjj", "lifting", "skateboarding", "fishing", "40k"]
 }
 ```
+**contributed** · [diffs-rs](https://github.com/plannotator/diffs-rs/pull/30) · [usage_rules](https://github.com/ash-project/usage_rules/pull/78) · [elixirschool](https://github.com/elixirschool/elixirschool/pull/3091) · [peonping](https://github.com/PeonPing/registry/pull/281)
 
-<pre><code>
-  
-┏━━━┓┏━━━┓┏━━━┓━━━━┏┓━━┏┓┏━━━┓┏┓━┏┓━━━━┏━━━┓┏━━━┓┏━━━┓┏━━━┓┏━━━┓━━━━┏━━━┓┏━━━┓┏┓┏┓┏┓┏━━┓━┏━━━┓┏┓━━┏┓━━━━━━
-┃┏━┓┃┃┏━━┛┃┏━━┛━━━━┃┗┓┏┛┃┃┏━┓┃┃┃━┃┃━━━━┃┏━┓┃┃┏━┓┃┃┏━┓┃┃┏━┓┃┃┏━━┛━━━━┃┏━┓┃┃┏━┓┃┃┃┃┃┃┃┃┏┓┃━┃┏━┓┃┃┗┓┏┛┃━━━━━━
-┃┗━━┓┃┗━━┓┃┗━━┓━━━━┗┓┗┛┏┛┃┃━┃┃┃┃━┃┃━━━━┃┗━━┓┃┗━┛┃┃┃━┃┃┃┃━┗┛┃┗━━┓━━━━┃┃━┗┛┃┃━┃┃┃┃┃┃┃┃┃┗┛┗┓┃┃━┃┃┗┓┗┛┏┛━━━━━━
-┗━━┓┃┃┏━━┛┃┏━━┛━━━━━┗┓┏┛━┃┃━┃┃┃┃━┃┃━━━━┗━━┓┃┃┏━━┛┃┗━┛┃┃┃━┏┓┃┏━━┛━━━━┃┃━┏┓┃┃━┃┃┃┗┛┗┛┃┃┏━┓┃┃┃━┃┃━┗┓┏┛━━━━━━━
-┃┗━┛┃┃┗━━┓┃┗━━┓━━━━━━┃┃━━┃┗━┛┃┃┗━┛┃━━━━┃┗━┛┃┃┃━━━┃┏━┓┃┃┗━┛┃┃┗━━┓━━━━┃┗━┛┃┃┗━┛┃┗┓┏┓┏┛┃┗━┛┃┃┗━┛┃━━┃┃━━┏┓┏┓┏┓
-┗━━━┛┗━━━┛┗━━━┛━━━━━━┗┛━━┗━━━┛┗━━━┛━━━━┗━━━┛┗┛━━━┗┛━┗┛┗━━━┛┗━━━┛━━━━┗━━━┛┗━━━┛━┗┛┗┛━┗━━━┛┗━━━┛━━┗┛━━┗┛┗┛┗┛
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-                                                                                           
-</code></pre>
-
-### Connect with me 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cole-boren/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:william.cole.boren@gmail.com)
+[![](https://img.shields.io/badge/linkedin-313131?style=flat)](https://www.linkedin.com/in/cole-boren/)
+[![](https://img.shields.io/badge/site-313131?style=flat)](https://github.com/williycole/cb-site)
